@@ -57,20 +57,20 @@ export function LogoCloud() {
           </p>
         </div>
 
-        {/* Compact Responsive 6-Column Grid on Desktop */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4 items-center justify-center">
+        {/* Responsive 4-Column Grid on Desktop */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 gap-3 sm:gap-4 items-center justify-center">
           {partners.map((partner, idx) => (
             <div
               key={`${partner.name}-${idx}`}
-              className="flex items-center justify-center h-14 sm:h-16 px-4 py-2 rounded-xl bg-white border border-slate-200/70 shadow-xs hover:shadow-md hover:border-slate-300 transition-all duration-200 group"
+              className="flex items-center justify-center h-14 sm:h-16 lg:h-28 px-4 py-2 lg:py-3 rounded-xl bg-white border border-slate-200/70 shadow-xs hover:shadow-md hover:border-slate-300 transition-all duration-200"
             >
               <div className="relative w-full h-full">
                 <Image
                   alt={`${partner.name} - Gül-Tekin Mühendislik`}
                   src={partner.logo}
-                  className="h-full w-full object-contain filter grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300"
+                  className="h-full w-full object-contain opacity-100"
                   fill
-                  sizes="(max-width: 768px) 33vw, 16vw"
+                  sizes="(min-width: 1280px) 288px, (min-width: 768px) 25vw, (min-width: 640px) 33vw, 50vw"
                   unoptimized={partner.logo.includes('cloudinary')}
                 />
               </div>
