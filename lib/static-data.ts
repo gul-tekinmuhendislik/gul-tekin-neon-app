@@ -83,21 +83,30 @@ export type Urun = {
   anasayfa_goster?: boolean;
 };
 
+type UrunImageOverride = Pick<Urun, "cloudinary_url" | "cloudinary_public_id"> & {
+  replace_existing?: boolean;
+};
+
 export function getAllUrunler(): Urun[] {
   // Keep approved image corrections separate so snapshot exports cannot erase them.
-  // Existing product images always take precedence over these missing-image fallbacks.
-  const imageOverrides = readStaticJson<
-    Record<string, Pick<Urun, "cloudinary_url" | "cloudinary_public_id">>
-  >(path.join(staticDir, "urun-image-overrides.json"), {});
+  // Existing images are preserved unless a product explicitly opts into replacement.
+  const imageOverrides = readStaticJson<Record<string, UrunImageOverride>>(
+    path.join(staticDir, "urun-image-overrides.json"),
+    {}
+  );
 
   return readTable<Urun>("urunler", []).map((urun) => {
     const imageOverride = Object.prototype.hasOwnProperty.call(imageOverrides, urun.slug)
       ? imageOverrides[urun.slug]
       : undefined;
-    if (urun.cloudinary_url || urun.gorsel_url || !imageOverride) {
+    if (!imageOverride) {
       return urun;
     }
-    return { ...urun, ...imageOverride };
+    const { replace_existing, ...imageFields } = imageOverride;
+    if ((urun.cloudinary_url || urun.gorsel_url) && !replace_existing) {
+      return urun;
+    }
+    return { ...urun, ...imageFields };
   });
 }
 
@@ -319,6 +328,7 @@ export type Mahalle = {
   mahalle_adi: string;
   slug: string;
   proje_sayisi?: number;
+  aciklama?: string;
 };
 
 export function getAllLokasyonlar(): Lokasyon[] {

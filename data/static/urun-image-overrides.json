@@ -10,5 +10,15 @@
   "varmeks-varm-up-35kw-isi-pompasi": {
     "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1796920728/gul-tekin/varmeks/varmeks-varm-up-official-20261210.png",
     "cloudinary_public_id": "gul-tekin/varmeks/varmeks-varm-up-official-20261210"
+  },
+  "varmeks-varm-commercial-duo-50kw": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1796922249/gul-tekin/varmeks/commercial-duo-50kw-official-20261210.png",
+    "cloudinary_public_id": "gul-tekin/varmeks/commercial-duo-50kw-official-20261210",
+    "replace_existing": true
+  },
+  "varmeks-varm-commercial-duo-92kw": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1796922249/gul-tekin/varmeks/commercial-duo-92kw-official-20261210.png",
+    "cloudinary_public_id": "gul-tekin/varmeks/commercial-duo-92kw-official-20261210",
+    "replace_existing": true
   }
 }
