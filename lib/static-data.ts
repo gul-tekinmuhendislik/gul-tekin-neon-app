@@ -84,11 +84,25 @@ export type Urun = {
 };
 
 export function getAllUrunler(): Urun[] {
-  return readTable<Urun>("urunler", []);
+  // Keep approved image corrections separate so snapshot exports cannot erase them.
+  // Existing product images always take precedence over these missing-image fallbacks.
+  const imageOverrides = readStaticJson<
+    Record<string, Pick<Urun, "cloudinary_url" | "cloudinary_public_id">>
+  >(path.join(staticDir, "urun-image-overrides.json"), {});
+
+  return readTable<Urun>("urunler", []).map((urun) => {
+    const imageOverride = Object.prototype.hasOwnProperty.call(imageOverrides, urun.slug)
+      ? imageOverrides[urun.slug]
+      : undefined;
+    if (urun.cloudinary_url || urun.gorsel_url || !imageOverride) {
+      return urun;
+    }
+    return { ...urun, ...imageOverride };
+  });
 }
 
 export function getUrunBySlug(slug: string): Urun | null {
-  return readOne<Urun>("urunler", "slug", slug);
+  return getAllUrunler().find((urun) => urun.slug === slug) || null;
 }
 
 export function getUrunlerByKategori(kategori: string): Urun[] {
@@ -305,7 +319,6 @@ export type Mahalle = {
   mahalle_adi: string;
   slug: string;
   proje_sayisi?: number;
-  aciklama?: string;
 };
 
 export function getAllLokasyonlar(): Lokasyon[] {
