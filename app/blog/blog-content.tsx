@@ -127,10 +127,6 @@ function BlogContent({ allPosts }: BlogContentProps) {
                       {(post.image_url || post.image) && (
                         <div className="relative h-48 w-full overflow-hidden rounded-t-lg">
                           <picture>
-                            <source
-                              srcSet={`/images/blog/${post.id}.webp`}
-                              type="image/webp"
-                            />
                             <img
                               src={post.image_url || post.image}
                               alt={post.title}
