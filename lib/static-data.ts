@@ -167,11 +167,21 @@ export type Hizmet = {
 };
 
 export function getAllHizmetler(): Hizmet[] {
-  return readTable<Hizmet>("hizmetler", []);
+  // Keep approved service illustrations independent of regenerated data snapshots.
+  const imageOverrides = readStaticJson<
+    Record<string, { cloudinary_url: string; cloudinary_public_id: string }>
+  >(path.join(staticDir, "hizmet-image-overrides.json"), {});
+
+  return readTable<Hizmet>("hizmetler", []).map((hizmet) => {
+    const imageOverride = Object.prototype.hasOwnProperty.call(imageOverrides, hizmet.slug)
+      ? imageOverrides[hizmet.slug]
+      : undefined;
+    return imageOverride ? { ...hizmet, ...imageOverride } : hizmet;
+  });
 }
 
 export function getHizmetBySlug(slug: string): Hizmet | null {
-  return readOne<Hizmet>("hizmetler", "slug", slug);
+  return getAllHizmetler().find((hizmet) => hizmet.slug === slug) || null;
 }
 
 export type Marka = {

@@ -1,0 +1,54 @@
+{
+  "isi-pompalari": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102617/gul-tekin/hizmetler-svg/20261212/isi-pompalari.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/isi-pompalari"
+  },
+  "su-depolari": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102692/gul-tekin/hizmetler-svg/20261212/su-depolari.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/su-depolari"
+  },
+  "akilli-oda-termostatlari": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102692/gul-tekin/hizmetler-svg/20261212/akilli-oda-termostatlari.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/akilli-oda-termostatlari"
+  },
+  "termosifonik-sistemler": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102692/gul-tekin/hizmetler-svg/20261212/termosifonik-sistemler.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/termosifonik-sistemler"
+  },
+  "pompalar": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102692/gul-tekin/hizmetler-svg/20261212/pompalar.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/pompalar"
+  },
+  "radyator": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102694/gul-tekin/hizmetler-svg/20261212/radyator.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/radyator"
+  },
+  "hidrofor-sistemleri": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102694/gul-tekin/hizmetler-svg/20261212/hidrofor-sistemleri.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/hidrofor-sistemleri"
+  },
+  "gunes-enerjisi": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102694/gul-tekin/hizmetler-svg/20261212/gunes-enerjisi.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/gunes-enerjisi"
+  },
+  "klima-sistemleri": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102694/gul-tekin/hizmetler-svg/20261212/klima-sistemleri.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/klima-sistemleri"
+  },
+  "sulama-sistemleri": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102697/gul-tekin/hizmetler-svg/20261212/sulama-sistemleri.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/sulama-sistemleri"
+  },
+  "tahliye-istasyonu": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102697/gul-tekin/hizmetler-svg/20261212/tahliye-istasyonu.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/tahliye-istasyonu"
+  },
+  "yerden-isitma-sistemleri": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102697/gul-tekin/hizmetler-svg/20261212/yerden-isitma-sistemleri.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/yerden-isitma-sistemleri"
+  },
+  "su-aritma-sistemleri": {
+    "cloudinary_url": "https://res.cloudinary.com/dgfdk0l8j/image/upload/v1797102697/gul-tekin/hizmetler-svg/20261212/su-aritma-sistemleri.svg",
+    "cloudinary_public_id": "gul-tekin/hizmetler-svg/20261212/su-aritma-sistemleri"
+  }
+}
