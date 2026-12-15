@@ -1,5 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { withBasePath } from '@/lib/base-path';
+import { buildContactHref } from '@/lib/form-page-urls';
 import {
   getAllUrunler,
   type Urun,
@@ -262,7 +264,7 @@ export default function YataySuDepolariPage() {
             </p>
             <div className="flex gap-4 justify-center">
               <Link
-                href="/contact"
+                href={buildContactHref(withBasePath("/urunler/yatay-su-depolari"))}
                 className="px-6 py-3 bg-white text-blue-600 font-medium rounded-lg hover:bg-blue-50 transition-colors"
               >
                 İletişime Geçin

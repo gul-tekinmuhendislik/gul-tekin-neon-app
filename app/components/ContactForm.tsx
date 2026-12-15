@@ -1,9 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { getFormPageUrls, type FormPageUrls } from "@/lib/form-page-urls";
 import { ArrowRight } from "lucide-react";
 
-type FormData = {
+type ContactFormData = FormPageUrls & {
   name: string;
   email: string;
   subject: string;
@@ -13,6 +14,15 @@ type FormData = {
 const FORMSPREE_ACTION = "https://formspree.io/f/mvkapqpl";
 
 export default function ContactForm() {
+  const [pageUrls, setPageUrls] = useState<FormPageUrls>({
+    source_url: "",
+    form_url: "",
+  });
+
+  useEffect(() => {
+    setPageUrls(getFormPageUrls(window.location.href, document.referrer));
+  }, []);
+
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<{
     type: "success" | "error" | null;
@@ -26,11 +36,12 @@ export default function ContactForm() {
     setSubmitStatus({ type: null, message: "" });
 
     const formData = new FormData(form);
-    const data: FormData = {
+    const data: ContactFormData = {
       name: formData.get("name") as string,
       email: formData.get("email") as string,
       subject: formData.get("subject") as string,
       message: formData.get("message") as string,
+      ...getFormPageUrls(window.location.href, document.referrer),
     };
 
     try {
@@ -70,6 +81,8 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} className="space-y-5" action={FORMSPREE_ACTION} method="POST">
+      <input type="hidden" name="source_url" value={pageUrls.source_url} />
+      <input type="hidden" name="form_url" value={pageUrls.form_url} />
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="name" className={labelClassName}>Ad Soyad</label>

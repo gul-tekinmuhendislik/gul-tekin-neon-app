@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
+import { withBasePath } from "@/lib/base-path";
+import { buildContactHref } from "@/lib/form-page-urls";
 import { notFound } from "next/navigation";
 import { decodeAndNormalizeSlug } from "@/lib/utils/slug";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
@@ -341,7 +343,7 @@ export default async function UrunDetailPage({
 
                 <div className="flex gap-4 mb-8">
                   <Link
-                    href="/contact"
+                    href={buildContactHref(withBasePath(`/urunler/${slug}`))}
                     className="flex-1 px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors text-center"
                   >
                     Teklif Al
@@ -533,3 +535,4 @@ export default async function UrunDetailPage({
     </>
   );
 }
+
