@@ -262,6 +262,11 @@ export type BlogPost = {
   updated_at?: string;
 };
 
+type BlogPostContentOverride = Partial<Pick<
+  BlogPost,
+  "title" | "content" | "summary" | "seo_title" | "seo_description" | "seo_keywords" | "updated_at"
+>>;
+
 export type GeneratedContent = {
   id: number;
   topic: string;
@@ -305,7 +310,30 @@ export function getAllBlogPosts(): BlogPost[] {
       created_at: g.created_at,
       updated_at: g.updated_at,
     }));
-  return [...posts, ...generated].sort(
+  // Keep approved editorial corrections independent of regenerated snapshots.
+  const contentOverrides = readStaticJson<Record<string, BlogPostContentOverride>>(
+    path.join(staticDir, "blog-content-overrides.json"),
+    {}
+  );
+
+  return [...posts, ...generated].map((post) => {
+    const override = Object.prototype.hasOwnProperty.call(contentOverrides, post.slug)
+      ? contentOverrides[post.slug]
+      : undefined;
+    if (!override) {
+      return post;
+    }
+    return {
+      ...post,
+      title: override.title ?? post.title,
+      content: prefixInternalLinks(override.content ?? post.content),
+      summary: override.summary ?? post.summary,
+      seo_title: override.seo_title ?? post.seo_title,
+      seo_description: override.seo_description ?? post.seo_description,
+      seo_keywords: override.seo_keywords ?? post.seo_keywords,
+      updated_at: override.updated_at ?? post.updated_at,
+    };
+  }).sort(
     (a, b) =>
       new Date(b.published_at || b.updated_at || b.created_at || 0).getTime() -
       new Date(a.published_at || a.updated_at || a.created_at || 0).getTime()
