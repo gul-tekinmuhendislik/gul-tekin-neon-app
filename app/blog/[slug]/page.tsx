@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
 import BlogDetailClient from "./page-client";
 import { getBlogPostBySlug, getAllUrunler, type BlogPost } from "@/lib/static-data";
 import { findRelatedProducts } from "@/lib/blog-related-products";
@@ -21,8 +22,11 @@ export async function generateMetadata({
       return {
         title: "Blog Yazısı Bulunamadı",
         description: "Aradığınız blog yazısı bulunamadı.",
+        robots: { index: false, follow: true },
       };
     }
+
+    const canonicalUrl = `https://gul-tekinmuhendislik.com/blog/${encodeURIComponent(post.slug)}`;
 
     const ogImages = post.image_url
       ? [
@@ -43,10 +47,10 @@ export async function generateMetadata({
         `${post.title} hakkında detaylı bilgi`,
       keywords: post.seo_keywords?.join(", "),
       alternates: {
-        canonical: `https://gul-tekinmuhendislik.com/blog/${slug}`,
+        canonical: canonicalUrl,
         languages: {
-          "tr-TR": `https://gul-tekinmuhendislik.com/blog/${slug}`,
-          "x-default": `https://gul-tekinmuhendislik.com/blog/${slug}`,
+          "tr-TR": canonicalUrl,
+          "x-default": canonicalUrl,
         },
       },
       openGraph: {
@@ -54,7 +58,7 @@ export async function generateMetadata({
         description:
           post.seo_description || post.meta_description,
         type: "article",
-        url: `https://gul-tekinmuhendislik.com/blog/${slug}`,
+        url: canonicalUrl,
         images: ogImages,
       },
       twitter: {
@@ -70,6 +74,7 @@ export async function generateMetadata({
     return {
       title: "Blog",
       description: "Gül-Tekin Mühendislik Blog",
+      robots: { index: false, follow: true },
     };
   }
 }
@@ -95,7 +100,7 @@ export default async function BlogDetailPage({
   const post = getBlogPostBySlug(slug) as BlogPost | null;
 
   if (!post) {
-    return <BlogDetailClient post={null as any} relatedProducts={[]} />;
+    notFound();
   }
 
   const allUrunler = getAllUrunler();

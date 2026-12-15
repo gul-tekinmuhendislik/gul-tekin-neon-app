@@ -312,9 +312,19 @@ export function getAllBlogPosts(): BlogPost[] {
   );
 }
 
+function normalizeBlogSlug(slug: string): string {
+  try {
+    return decodeURIComponent(slug).normalize("NFC");
+  } catch {
+    // Malformed percent escapes must not break the page lookup.
+    return slug.normalize("NFC");
+  }
+}
+
 export function getBlogPostBySlug(slug: string): BlogPost | null {
   const posts = getAllBlogPosts();
-  return posts.find((p) => p.slug === slug) || null;
+  const normalizedSlug = normalizeBlogSlug(slug);
+  return posts.find((p) => normalizeBlogSlug(p.slug) === normalizedSlug) || null;
 }
 
 export function getAllBlogPostSlugs(): string[] {
