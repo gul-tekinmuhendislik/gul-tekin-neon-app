@@ -10,6 +10,9 @@ import { CONTACT_INFO } from "@/lib/contact-info";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "https://gul-tekinmuhendislik.com/contact",
+  },
   title: "İletişim",
   description: "Bodrum ve Yalıkavak'taki mekanik tesisat, ısı pompası ve enerji projeleriniz için Gül-Tekin Mühendislik ile iletişime geçin.",
   openGraph: {

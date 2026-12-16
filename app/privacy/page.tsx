@@ -3,6 +3,9 @@ import Link from 'next/link';
 import { CONTACT_INFO } from '@/lib/contact-info';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://gul-tekinmuhendislik.com/privacy',
+  },
   title: 'Gizlilik Politikası | Gül-Tekin Mühendislik',
   description: 'Gül-Tekin Mühendislik gizlilik politikası ve kişisel verilerin korunması hakkında bilgiler.',
   robots: 'index, follow',

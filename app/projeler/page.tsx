@@ -5,6 +5,9 @@ import ProjelerList from './projeler-list';
 import ProjelerLive from './projeler-live';
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://gul-tekinmuhendislik.com/projeler',
+  },
   title: 'Projeler - Gül-Tekin Mühendislik',
   description: 'Gül-Tekin Mühendislik olarak tamamladığımız ve devam eden projelerimiz. Muğla bölgesinde 500+ başarılı proje.',
   openGraph: {
