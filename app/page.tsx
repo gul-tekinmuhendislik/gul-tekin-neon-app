@@ -12,6 +12,7 @@ import VarmeksWarrantyFeatures from "@/components/VarmeksWarrantyFeatures";
 import HeatPumpTroubleshooter from "@/components/HeatPumpTroubleshooter";
 import LGProducts from "@/components/LGProducts";
 import AldeaProducts from "@/components/AldeaProducts";
+import BodrumHeatPumpPromo from "@/components/BodrumHeatPumpPromo";
 import { getHomeMetricsFromSnapshot } from '@/lib/static-data';
 
 export const revalidate = 3600;
@@ -42,6 +43,7 @@ export default function Home() {
       <LogoCloud />
       <VarmeksPromoSidebar />
       <VarmeksProducts />
+      <BodrumHeatPumpPromo />
       <AldeaProducts />
       <VarmeksWarrantyFeatures />
       <IntegrationsSection />
