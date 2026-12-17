@@ -237,7 +237,7 @@ Ayrıca şunları da ekle:
   }
 }
 
-function generateSlug(text: string): string {
+export function generateSlug(text: string): string {
   const turkishMap: { [key: string]: string } = {
     'ç': 'c', 'Ç': 'c',
     'ğ': 'g', 'Ğ': 'g',

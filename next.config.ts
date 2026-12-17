@@ -51,6 +51,11 @@ const nextConfig: NextConfig = {
         hostname: 'v5.airtableusercontent.com',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'pub-gul-tekin.r2.dev',
+        pathname: '/**',
+      },
     ],
   },
   
