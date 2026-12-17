@@ -21,6 +21,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^2.0.24",
+    "@composio/core": "^0.35.0",
     "@google-cloud/aiplatform": "^5.7.0",
     "@google-cloud/vertexai": "^1.10.0",
     "@google/generative-ai": "^0.24.1",
@@ -30,6 +31,7 @@
     "@types/google.maps": "^3.58.1",
     "@vercel/analytics": "^1.5.0",
     "@vercel/speed-insights": "^1.2.0",
+    "@zernio/node": "^0.4.230",
     "ai": "^5.0.34",
     "cloudinary": "^2.7.0",
     "clsx": "^2.1.1",

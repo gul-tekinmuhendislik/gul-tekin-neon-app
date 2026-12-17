@@ -8,8 +8,8 @@
     "resim_url": "/DJI_0045.jpg",
     "aktif": true,
     "sira": 2,
-    "created_at": "2025-09-19T05:23:29.779Z",
-    "updated_at": "2025-10-21T06:59:53.472Z"
+    "created_at": "2025-09-19T08:23:29.779Z",
+    "updated_at": "2025-10-21T09:59:53.472Z"
   },
   {
     "id": 3,
@@ -20,8 +20,8 @@
     "resim_url": "/3d8182fb-45c7-4511-2f44-44d3252dccec.jpg",
     "aktif": true,
     "sira": 3,
-    "created_at": "2025-09-19T05:23:29.779Z",
-    "updated_at": "2025-10-21T07:02:03.221Z"
+    "created_at": "2025-09-19T08:23:29.779Z",
+    "updated_at": "2025-10-21T10:02:03.221Z"
   },
   {
     "id": 4,
@@ -32,8 +32,8 @@
     "resim_url": "/mentese14.jpeg",
     "aktif": true,
     "sira": 4,
-    "created_at": "2025-09-19T05:23:29.779Z",
-    "updated_at": "2025-10-21T07:02:44.959Z"
+    "created_at": "2025-09-19T08:23:29.779Z",
+    "updated_at": "2025-10-21T10:02:44.959Z"
   },
   {
     "id": 1,
@@ -44,8 +44,8 @@
     "resim_url": "/DJI_0025.JPG",
     "aktif": true,
     "sira": 1,
-    "created_at": "2025-09-19T05:23:29.779Z",
-    "updated_at": "2025-10-21T07:05:58.962Z"
+    "created_at": "2025-09-19T08:23:29.779Z",
+    "updated_at": "2025-10-21T10:05:58.962Z"
   },
   {
     "id": 5,
@@ -56,8 +56,8 @@
     "resim_url": "/dalaman.jpg",
     "aktif": true,
     "sira": 5,
-    "created_at": "2025-10-31T07:53:48.119Z",
-    "updated_at": "2025-10-31T07:53:48.119Z"
+    "created_at": "2025-10-31T10:53:48.119Z",
+    "updated_at": "2025-10-31T10:53:48.119Z"
   },
   {
     "id": 6,
@@ -68,8 +68,8 @@
     "resim_url": "/datca.jpg",
     "aktif": true,
     "sira": 6,
-    "created_at": "2025-10-31T07:53:48.212Z",
-    "updated_at": "2025-10-31T07:53:48.212Z"
+    "created_at": "2025-10-31T10:53:48.212Z",
+    "updated_at": "2025-10-31T10:53:48.212Z"
   },
   {
     "id": 7,
@@ -80,8 +80,8 @@
     "resim_url": "/fethiye.jpg",
     "aktif": true,
     "sira": 7,
-    "created_at": "2025-10-31T07:53:48.300Z",
-    "updated_at": "2025-10-31T07:53:48.300Z"
+    "created_at": "2025-10-31T10:53:48.300Z",
+    "updated_at": "2025-10-31T10:53:48.300Z"
   },
   {
     "id": 8,
@@ -92,8 +92,8 @@
     "resim_url": "/KAVAKLIDERE-1.jpg",
     "aktif": true,
     "sira": 8,
-    "created_at": "2025-10-31T07:53:48.384Z",
-    "updated_at": "2025-10-31T07:53:48.384Z"
+    "created_at": "2025-10-31T10:53:48.384Z",
+    "updated_at": "2025-10-31T10:53:48.384Z"
   },
   {
     "id": 9,
@@ -104,8 +104,8 @@
     "resim_url": "/koycegiz.jpg",
     "aktif": true,
     "sira": 9,
-    "created_at": "2025-10-31T07:53:48.469Z",
-    "updated_at": "2025-10-31T07:53:48.469Z"
+    "created_at": "2025-10-31T10:53:48.469Z",
+    "updated_at": "2025-10-31T10:53:48.469Z"
   },
   {
     "id": 10,
@@ -116,8 +116,8 @@
     "resim_url": "/marmaris.jpg",
     "aktif": true,
     "sira": 10,
-    "created_at": "2025-10-31T07:53:48.553Z",
-    "updated_at": "2025-10-31T07:53:48.553Z"
+    "created_at": "2025-10-31T10:53:48.553Z",
+    "updated_at": "2025-10-31T10:53:48.553Z"
   },
   {
     "id": 11,
@@ -128,8 +128,8 @@
     "resim_url": "/ortaca.jpg",
     "aktif": true,
     "sira": 11,
-    "created_at": "2025-10-31T07:53:48.638Z",
-    "updated_at": "2025-10-31T07:53:48.638Z"
+    "created_at": "2025-10-31T10:53:48.638Z",
+    "updated_at": "2025-10-31T10:53:48.638Z"
   },
   {
     "id": 12,
@@ -140,8 +140,8 @@
     "resim_url": "/seydikemer.jpg",
     "aktif": true,
     "sira": 12,
-    "created_at": "2025-10-31T07:53:48.722Z",
-    "updated_at": "2025-10-31T07:53:48.722Z"
+    "created_at": "2025-10-31T10:53:48.722Z",
+    "updated_at": "2025-10-31T10:53:48.722Z"
   },
   {
     "id": 13,
@@ -152,7 +152,7 @@
     "resim_url": "/ula.jpg",
     "aktif": true,
     "sira": 13,
-    "created_at": "2025-10-31T07:53:48.806Z",
-    "updated_at": "2025-10-31T07:53:48.806Z"
+    "created_at": "2025-10-31T10:53:48.806Z",
+    "updated_at": "2025-10-31T10:53:48.806Z"
   }
 ]
