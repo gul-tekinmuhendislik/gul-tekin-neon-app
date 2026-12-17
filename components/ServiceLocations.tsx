@@ -46,7 +46,7 @@ const locations = [
   {
     id: 4,
     name: 'Muğla Merkez',
-    slug: 'mentese-mugla',
+    slug: 'mentese',
     description: 'Menteşe ilçesinde tüm mühendislik ihtiyaçlarınıza çözüm',
     icon: (
       <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
